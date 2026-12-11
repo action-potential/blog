@@ -1,6 +1,6 @@
 ---
 title: "Six weeks since moving to India"
-date: 2026-10-18T13:04:50+01:00
+date: 2026-12-12T13:04:50+01:00
 draft: false
 Description: "Six weeks since moving to India"
 ---
@@ -21,7 +21,7 @@ My life is one of uncompromising tenacity: my father wanted me to leave school a
 
 And in the UK, when I faced academic bullying, I first put forward my case calmly for an internal investigation. When that didn't go well, I pursued the case at an Employment Tribunal and got a favourable settlement. This was not an easy journey as the university lawyers sent threatening letters, warning me of being liable for disproportionate costs, which led my union to withdraw their support. Nevertheless, I represented myself through three hearings, six case management applications, over 1000 pages of disclosure, and several correspondences. Though I never quite expected to hear this, the judge made a remark at a public hearing that a fraud is a fraud and he does not need any more evidence to see that and warned the university that the final hearing would be even more uncomfortable for them.
 
-But there's a difference between tenacity and pursuit - one that I am particularly sensitive to. When it comes to love, my tenacity is about steadfast commitment: I have expressed my feelings - however imperfectly - and have respected the liberty of my beloved to reciprocate or not. I wish circumstances were kinder to us, and that the difference between restraint and indifference were legible. But between the impossible choice of honoring a boundary versus breaching it for another declaration, I have truly lost my way. I am sorry for letting hope carry the weight of silence for so long.  
+But there's a difference between tenacity and pursuit - I can drag someone kicking and screaming to the court but not to the altar. And so, I have expressed my feelings - however imperfectly - and have respected the liberty of my beloved to reciprocate or not. I wish circumstances were kinder to us, and that the difference between restraint and indifference were legible. But between the impossible choice of honoring a boundary versus breaching it for another declaration, I have truly lost my way. I am sorry for letting hope carry the weight of silence for so long.  
 
 I remain unwavering in my commitment as well as my desire to be chosen. 
 

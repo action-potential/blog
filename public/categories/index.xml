@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories on In search of my Wentworth</title>
-    <link>https://Aero264.github.io/in-search-of-my-wentworth/categories/</link>
+    <link>https://Aero264.github.io/blog/categories/</link>
     <description>Recent content in Categories on In search of my Wentworth</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="https://Aero264.github.io/in-search-of-my-wentworth/categories/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://Aero264.github.io/blog/categories/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
