@@ -1,6 +1,6 @@
 ---
 title: "Six weeks since moving to India"
-date: 2026-12-12T13:04:50+01:00
+date: 2026-12-11T13:04:50+01:00
 draft: false
 Description: "Six weeks since moving to India"
 ---
