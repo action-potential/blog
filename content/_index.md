@@ -15,13 +15,13 @@ In other news, I have started constructing a house in my hometown. I do not envi
 
 What next? Well, it is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. Or in my case, a husband. Though no one in my family knows that part. 
 
-Marriage is something that never crossed my mind until my late twenties. Right from childhood, I have faced several challenges and worked my way through those. Wanting marriage is the first time I have truly realised that not everything in life can be achieved by grinding as a single player. I can (and have) drag someone kicking and screaming to the court but not to the altar. 
+Marriage is something that never crossed my mind until my late twenties. Right from childhood, I have faced several challenges and worked my way through those. Afer all, where there is a will, there is a way. But wanting marriage is the first time I have truly realised that not everything in life can be achieved by grinding as a single player. I can drag someone kicking and screaming to the court but not to the altar. 
 
 Therefore, I have only one desire when it comes to marriage: that my partner and I choose to be with each other every single day for the rest of our lives. I want us both to have independent and successful careers, friends, aspirations, and hobbies, and that our association is a commitment that we choose to honour, rather than something imposed by one over another. If that makes me a romantic idealist, so be it.
 
 In the past, I have expressed my feelings - however imperfectly - and have respected the liberty of my beloved to reciprocate or not. I wish circumstances were kinder to us, and that the difference between restraint and indifference were legible. But between the impossible choice of honoring a boundary versus breaching it for another declaration, I have truly lost my way. I am sorry for letting hope carry the weight of silence for so long.  
 
-I remain unwavering in my choice and commitment as well as my desire to be chosen. After all, who doesn't like a happy ending, especially one that is earned?
+I remain unwavering in my choice and commitment as well as my desire to be chosen. Who doesn't like a happy ending, especially one that is earned?
 
 
 
