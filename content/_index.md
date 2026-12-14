@@ -15,9 +15,9 @@ In other news, I have started constructing a house in my hometown. I do not envi
 
 What next? Well, it is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. Or in my case, a husband. Though no one in my family knows that part. 
 
-In the past, between the impossible choice of respecting a boundary versus breaching it for demonstrating care and affection, I have truly lost my way. I am sorry for letting hope carry the weight of silence for so long. I wish circumstances were kinder, and that the difference between restraint and indifference were legible. 
+Right from childhood, I have faced several challenges and worked my way through those. But love is different - not everything in life can be achieved by grinding as a single player. I can drag someone kicking and screaming to the court but not to the altar. 
 
-Marriage is something that never crossed my mind until my late twenties. Right from childhood, I have faced several challenges and worked my way through those. But wanting marriage is the first time I have truly realised that not everything in life can be achieved by grinding as a single player. I can drag someone kicking and screaming to the court but not to the altar. 
+In the past, between the impossible choice of respecting a boundary versus breaching it for demonstrating care and affection, I have truly lost my way. I am sorry for letting hope carry the weight of silence for so long. I wish circumstances were kinder, and that the difference between restraint and indifference were legible. 
 
 Therefore, I have only one desire when it comes to marriage: that my partner and I choose to be with each other every single day for the rest of our lives. I want us both to have independent and successful careers, friends, aspirations, and hobbies, and that our association is a commitment that we choose to honour, rather than something imposed by one over another. 
 
