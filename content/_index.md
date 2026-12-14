@@ -21,7 +21,8 @@ But equally, when someone implies that I can't get rid of them from my life that
 
 There's a beautiful word in my language: [கெழுதகைமை](https://www.thirukkural.net/en/kural/adhigaram-081.html) - there's no English equivalent, but it concerns the trust, familiarity, and liberties that come with a relationship founded on deep affection. It characterizes such relationships as those enduring despite hurt and misunderstanding:
 
-அழிவந்த செய்யினும் அன்பறார் அன்பின்
+அழிவந்த செய்யினும் அன்பறார் அன்பின் 
+
 வழிவந்த கேண்மை யவர்.
 
 I sincerely hope that we do not lose our way between respecting a boundary and demonstrating care, and let that affection endure. 
