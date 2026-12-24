@@ -15,11 +15,11 @@ As luck would have it, my advisor and colleague were attracted to the potential 
 
 It was during this time that I received a gift from you. Something I never expected to receive, but has meant the world to me ever since. That despite whatever the troubles afflicting me that Christmas, someone important remembered me and shared their affection.
 
-Christmas is a time for warmth, togetherness and belonging. Thank you for bringing me a sense of home when I needed the most, I truly appreciate it! I know you wanted me to thank you publicly in the office group chat, but given the circumstances I didn't. That is not the only time I have let you down. Physical presence often conveyed things we never gave words to, and prevented a lot of misunderstandings. I wish I had come to realise that sooner, and I am sorry for the prolonged silence on my part.
+Christmas is a time for warmth, togetherness, and belonging. Thank you for bringing me a sense of home when I needed the most, I truly appreciate it! I know you wanted me to thank you publicly in the office group chat, but given the circumstances I didn't. That is not the only time I have let you down. Physical presence often conveyed things we never gave words to, and prevented a lot of misunderstandings. I wish I had come to realise that sooner, and I am sorry for the prolonged silence on my part.
 
 That being said, you are not walking out of this free either. Reading a book called "Pricing the future" and practising its principles of analytical thinking and assigning value to options eventually got me to be accused of mathematically modelling people. I blame you! Also, remembering my roots as an "engineer" and not a "mathematician", I do have a piece of wisdom this Christmas: **You realise the value of an option only when you exercise it.** 
 
-I exercise mine to bring you seasons greetings:
+I exercise mine to bring you season's greetings:
 >Good tidings we bring for you and your kin  
 >Good tidings for Christmas and a Happy New Year!
  
